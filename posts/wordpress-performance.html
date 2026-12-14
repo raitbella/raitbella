@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#18181b" />
+  <meta name="description" content="A practical checklist for improving WordPress performance on small-business websites." />
+  <title>How I optimize WP performance for small business sites | Raitbella</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/dark-default.css" />
+  <link rel="stylesheet" href="../css/post-monetization.css" />
+</head>
+<body class="min-h-screen bg-zinc-100 text-zinc-800 antialiased">
+  <div class="mx-auto flex min-h-screen max-w-5xl flex-col px-4">
+    <header class="border-b border-zinc-200 py-5">
+      <div class="mx-auto flex w-full max-w-4xl items-center justify-between gap-4">
+        <a href="../index.html" class="inline-flex items-center gap-2 font-mono font-bold text-zinc-900 no-underline">
+          <span aria-hidden="true">&gt;</span>
+          <span id="terminal-command" class="font-sans text-sm font-medium">$ cd /home/</span>
+          <span class="logo-caret inline-block h-4 w-2 rounded-sm bg-amber-600" aria-hidden="true"></span>
+        </a>
+        <nav class="flex items-center gap-3 text-sm font-medium" aria-label="Main navigation">
+          <a href="../blog.html" class="rounded-full border border-zinc-300 px-4 py-2 text-zinc-700 transition hover:border-amber-500 hover:text-amber-600">Blog</a>
+          <a href="mailto:contact@raitbella.com" class="rounded-full bg-amber-600 px-4 py-2 text-zinc-950 transition hover:bg-amber-500">Hire Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-3xl flex-1 py-12">
+      <div id="carbon-ad-slot" class="carbon-ad-slot" aria-label="Advertisement"></div>
+      <article>
+        <a href="../blog.html" class="mb-8 inline-block text-sm font-medium text-amber-600 hover:text-amber-500">← Back to Blog</a>
+        <p class="mb-3 text-xs font-semibold uppercase tracking-widest text-zinc-500">WordPress</p>
+        <h1 class="mb-5 text-3xl font-bold leading-tight text-zinc-900 md:text-4xl">How I optimize WP performance for small business sites</h1>
+        <p class="mb-10 text-lg leading-relaxed text-zinc-600">Caching layers, image strategy, and database cleanup checklist.</p>
+
+        <div class="space-y-7 text-base leading-7 text-zinc-700">
+          <section>
+            <h2 class="mb-2 text-xl font-semibold text-zinc-900">Start with a baseline</h2>
+            <p>Check a few representative pages on mobile and desktop before changing anything. Record load time, page weight, and the largest assets. A baseline helps separate real improvements from changes that only feel faster.</p>
+          </section>
+
+          <section>
+            <h2 class="mb-2 text-xl font-semibold text-zinc-900">Make images lighter</h2>
+            <p>Resize images to the dimensions they are displayed at, compress them, and use a modern format such as WebP where supported. Lazy-load images below the fold, while keeping the main above-the-fold image eager to load.</p>
+          </section>
+
+          <section>
+            <h2 class="mb-2 text-xl font-semibold text-zinc-900">Use caching at the right layers</h2>
+            <p>Page caching can avoid rebuilding the same page for every visitor. Browser caching reduces repeat downloads, while object caching can help sites with heavier database work when the hosting environment supports it. Check that logged-in and personalized pages are excluded from public page caches.</p>
+          </section>
+
+          <section>
+            <h2 class="mb-2 text-xl font-semibold text-zinc-900">Keep the WordPress stack lean</h2>
+            <p>Review plugins and theme features that load scripts or styles across the whole site. Remove unused plugins, avoid overlapping optimization tools, and load assets only where they are needed. Back up the site before changing database cleanup or optimization settings.</p>
+          </section>
+
+          <section>
+            <h2 class="mb-2 text-xl font-semibold text-zinc-900">Measure again</h2>
+            <p>Repeat the same checks after each group of changes. This makes it easier to keep the improvements that help and roll back changes that add complexity without improving the visitor experience.</p>
+          </section>
+        </div>
+
+        <aside class="support-card mt-12" aria-labelledby="support-title">
+          <div>
+            <h2 id="support-title" class="text-lg font-semibold text-zinc-900">Enjoyed this article?</h2>
+            <p class="mt-1 text-sm text-zinc-600">If it was useful, you can support more practical guides.</p>
+          </div>
+          <button class="coffee-button" type="button" disabled title="Add your Buy Me a Coffee page URL to activate this button">☕ Buy me a coffee</button>
+        </aside>
+      </article>
+    </main>
+
+    <footer class="border-t border-zinc-200 py-8 text-center text-sm text-zinc-500">
+      <span>© 2026</span>
+      <span class="mx-2">•</span>
+      <a href="https://raitbella.dev" class="transition hover:text-amber-500">raitbella.dev</a>
+    </footer>
+  </div>
+  <script src="../js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+/* The site opens in dark mode; this stylesheet only changes colors. */
+:root { color-scheme: dark; }
+
+body,
+[class~="bg-zinc-100"] {
+  background-color: #18181b !important;
+}
+
+body,
+[class~="text-zinc-800"],
+[class~="text-zinc-700"],
+[class~="text-zinc-300"] {
+  color: #d4d4d8 !important;
+}
+
+[class~="text-zinc-900"],
+[class~="text-zinc-100"],
+[class~="text-zinc-200"] {
+  color: #f4f4f5 !important;
+}
+
+[class~="text-zinc-600"],
+[class~="text-zinc-500"],
+[class~="text-zinc-400"] {
+  color: #a1a1aa !important;
+}
+
+[class~="text-amber-600"] { color: #fbbf24 !important; }
+
+[class~="bg-white/90"],
+[class~="bg-white/80"] {
+  background-color: rgb(39 39 42 / 80%) !important;
+}
+
+[class~="border-zinc-200"],
+[class~="border-zinc-300"],
+[class~="border-zinc-700"],
+[class~="border-zinc-800"] {
+  border-color: #3f3f46 !important;
+}

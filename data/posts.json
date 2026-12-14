@@ -1,0 +1,14 @@
+{
+  "categories": [
+    { "id": "wordpress", "label": "WordPress" }
+  ],
+  "posts": [
+    {
+      "slug": "wordpress-performance",
+      "title": "How I optimize WP performance for small business sites",
+      "category": "wordpress",
+      "summary": "Caching layers, image strategy, and database cleanup checklist.",
+      "url": "posts/wordpress-performance.html"
+    }
+  ]
+}

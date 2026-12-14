@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="description" content="Blog posts and notes by Rachid Aitbellaouakrim" />
+  <meta name="theme-color" content="#18181b" />
+  <title>Blog | Raitbella.com</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/dark-default.css">
+  <style>
+    @keyframes caret-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .logo-caret {
+      animation: caret-blink 1s step-end infinite;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-zinc-100 text-zinc-800 antialiased transition-colors">
+  <div class="mx-auto flex min-h-screen max-w-5xl flex-col px-4">
+    <header class="border-b border-zinc-200 py-5">
+      <div class="mx-auto flex w-full max-w-4xl items-center justify-between gap-4">
+        <a href="index.html" class="inline-flex items-center gap-2 font-mono font-bold text-zinc-900 no-underline">
+          <span>&gt;</span>
+          <span id="terminal-command" class="font-sans text-sm font-medium">$ cd /home/</span>
+          <span class="logo-caret inline-block h-4 w-2 rounded-sm bg-amber-600"></span>
+        </a>
+        <div class="flex items-center gap-3">
+          <nav class="flex items-center gap-3 text-sm font-medium">
+            <a href="blog.html" class="rounded-full border border-zinc-300 px-4 py-2 text-zinc-700 transition hover:border-amber-500 hover:text-amber-600">Blog</a>
+            <a href="mailto:contact@raitbella.com" class="rounded-full bg-amber-600 px-4 py-2 text-zinc-950 transition hover:bg-amber-500">Hire Me</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-4xl flex-1 py-12">
+      <article>
+        <h1 class="mb-3 text-4xl font-bold text-zinc-900">Blog</h1>
+
+        <div class="blog-filters mt-8 flex flex-wrap gap-3" id="blog-filters" role="group" aria-label="Blog Categories"></div>
+
+        <div class="blog-grid mt-8 grid grid-cols-1 gap-4 md:grid-cols-2" id="blog-grid" aria-live="polite"></div>
+
+        <p class="mt-6 text-zinc-600" id="blog-status" role="status">Loading posts…</p>
+      </article>
+    </main>
+
+    <footer class="border-t border-zinc-200 py-8 text-center text-sm text-zinc-500">
+      <span>© 2026</span>
+      <span class="mx-2">•</span>
+      <a href="https://raitbella.dev" class="transition hover:text-amber-500">raitbella.dev</a>
+    </footer>
+  </div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+</html>
+
+
