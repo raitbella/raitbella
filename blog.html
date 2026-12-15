@@ -17,6 +17,9 @@
     .logo-caret {
       animation: caret-blink 1s step-end infinite;
     }
+    @media (prefers-reduced-motion: reduce) {
+      .logo-caret { animation: none; }
+    }
   </style>
 </head>
 <body class="min-h-screen bg-zinc-100 text-zinc-800 antialiased transition-colors">
@@ -25,7 +28,7 @@
       <div class="mx-auto flex w-full max-w-4xl items-center justify-between gap-4">
         <a href="index.html" class="inline-flex items-center gap-2 font-mono font-bold text-zinc-900 no-underline">
           <span>&gt;</span>
-          <span id="terminal-command" class="font-sans text-sm font-medium">$ cd /home/</span>
+          <span id="terminal-command" class="font-mono text-sm font-medium">$ cd /home/</span>
           <span class="logo-caret inline-block h-4 w-2 rounded-sm bg-amber-600"></span>
         </a>
         <div class="flex items-center gap-3">
@@ -41,11 +44,21 @@
       <article>
         <h1 class="mb-3 text-4xl font-bold text-zinc-900">Blog</h1>
 
-        <div class="blog-filters mt-8 flex flex-wrap gap-3" id="blog-filters" role="group" aria-label="Blog Categories"></div>
+        <div class="blog-filters mt-8 flex flex-wrap gap-3" id="blog-filters" role="group" aria-label="Blog Categories">
+          <button class="filter-btn rounded-full border border-amber-500/90 px-4 py-2 text-sm font-semibold" type="button" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter-btn rounded-full border border-amber-500/90 px-4 py-2 text-sm font-semibold" type="button" aria-pressed="false" data-filter="wordpress">WordPress</button>
+        </div>
 
-        <div class="blog-grid mt-8 grid grid-cols-1 gap-4 md:grid-cols-2" id="blog-grid" aria-live="polite"></div>
+        <div class="blog-grid mt-8 grid grid-cols-1 gap-4 md:grid-cols-2" id="blog-grid" aria-live="polite">
+          <article class="blog-card rounded-xl border border-zinc-200 bg-white/90 p-5" data-category="wordpress">
+            <p class="blog-card__tag mb-2 inline-block text-xs uppercase tracking-wider text-zinc-500">WordPress</p>
+            <h2 class="mb-2 text-xl font-semibold text-zinc-900">How I optimize WP performance for small business sites</h2>
+            <p class="mb-3 text-zinc-700">Caching layers, image strategy, and database cleanup checklist.</p>
+            <a class="font-semibold text-amber-600 hover:text-amber-500" href="posts/wordpress-performance.html">Read article</a>
+          </article>
+        </div>
 
-        <p class="mt-6 text-zinc-600" id="blog-status" role="status">Loading posts…</p>
+        <p class="mt-6 text-zinc-600" id="blog-status" role="status" hidden></p>
       </article>
     </main>
 

@@ -68,7 +68,9 @@
     });
 
     statusNode.hidden = visiblePosts.length !== 0;
-    statusNode.textContent = 'No posts found in this category.';
+    statusNode.textContent = visiblePosts.length === 0
+      ? (selectedCategory === 'all' ? 'No posts are available yet.' : 'No posts found in this category.')
+      : '';
   }
 
   fetch('data/posts.json')
@@ -91,7 +93,10 @@
       renderPosts();
     })
     .catch(function () {
-      statusNode.hidden = false;
-      statusNode.textContent = 'Blog posts could not be loaded. Please try again later.';
+      // Keep the static article list in place when JavaScript data cannot be loaded.
+      if (gridNode.children.length === 0) {
+        statusNode.hidden = false;
+        statusNode.textContent = 'Blog posts could not be loaded. Please try again later.';
+      }
     });
 })();

@@ -5,6 +5,10 @@
   }
 
   var phrase = '$ cd /home/';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    commandNode.textContent = phrase;
+    return;
+  }
   var index = 0;
   commandNode.dataset.typed = '1';
   commandNode.textContent = '';
